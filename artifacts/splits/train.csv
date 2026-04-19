@@ -1,0 +1,39 @@
+lesion_id,image_id,dx,dx_type,age,sex,localization,image_path,label
+HAM_0002951,ISIC_0024341,nv,follow_up,25.0,female,lower extremity,dataset/HAM10000_images/ISIC_0024341.jpg,5
+HAM_0006872,ISIC_0024345,bcc,histo,85.0,male,back,dataset/HAM10000_images/ISIC_0024345.jpg,1
+HAM_0002847,ISIC_0024353,nv,follow_up,50.0,male,trunk,dataset/HAM10000_images/ISIC_0024353.jpg,5
+HAM_0004535,ISIC_0024364,nv,follow_up,45.0,male,upper extremity,dataset/HAM10000_images/ISIC_0024364.jpg,5
+HAM_0002718,ISIC_0024316,nv,follow_up,55.0,male,back,dataset/HAM10000_images/ISIC_0024316.jpg,5
+HAM_0004897,ISIC_0024352,nv,histo,30.0,female,lower extremity,dataset/HAM10000_images/ISIC_0024352.jpg,5
+HAM_0000550,ISIC_0024306,nv,follow_up,45.0,male,trunk,dataset/HAM10000_images/ISIC_0024306.jpg,5
+HAM_0001758,ISIC_0024362,nv,follow_up,50.0,male,trunk,dataset/HAM10000_images/ISIC_0024362.jpg,5
+HAM_0001477,ISIC_0024308,nv,follow_up,55.0,female,trunk,dataset/HAM10000_images/ISIC_0024308.jpg,5
+HAM_0005676,ISIC_0024357,nv,follow_up,45.0,female,trunk,dataset/HAM10000_images/ISIC_0024357.jpg,5
+HAM_0003350,ISIC_0024310,mel,histo,60.0,male,chest,dataset/HAM10000_images/ISIC_0024310.jpg,4
+HAM_0000933,ISIC_0024358,bkl,histo,60.0,female,back,dataset/HAM10000_images/ISIC_0024358.jpg,2
+HAM_0001160,ISIC_0024340,nv,histo,10.0,female,foot,dataset/HAM10000_images/ISIC_0024340.jpg,5
+HAM_0005605,ISIC_0024361,nv,histo,35.0,male,chest,dataset/HAM10000_images/ISIC_0024361.jpg,5
+HAM_0000981,ISIC_0024311,nv,follow_up,75.0,female,back,dataset/HAM10000_images/ISIC_0024311.jpg,5
+HAM_0006732,ISIC_0024336,bkl,histo,50.0,female,lower extremity,dataset/HAM10000_images/ISIC_0024336.jpg,2
+HAM_0001534,ISIC_0024365,nv,follow_up,50.0,female,abdomen,dataset/HAM10000_images/ISIC_0024365.jpg,5
+HAM_0002450,ISIC_0024318,df,consensus,65.0,female,lower extremity,dataset/HAM10000_images/ISIC_0024318.jpg,3
+HAM_0004534,ISIC_0024363,nv,histo,40.0,male,back,dataset/HAM10000_images/ISIC_0024363.jpg,5
+HAM_0003121,ISIC_0024347,nv,follow_up,25.0,female,upper extremity,dataset/HAM10000_images/ISIC_0024347.jpg,5
+HAM_0002809,ISIC_0024338,bkl,histo,45.0,female,face,dataset/HAM10000_images/ISIC_0024338.jpg,2
+HAM_0005530,ISIC_0024360,bcc,histo,50.0,female,chest,dataset/HAM10000_images/ISIC_0024360.jpg,1
+HAM_0000150,ISIC_0024343,nv,histo,50.0,male,back,dataset/HAM10000_images/ISIC_0024343.jpg,5
+HAM_0001525,ISIC_0024355,nv,histo,35.0,male,upper extremity,dataset/HAM10000_images/ISIC_0024355.jpg,5
+HAM_0000380,ISIC_0024344,nv,histo,85.0,female,back,dataset/HAM10000_images/ISIC_0024344.jpg,5
+HAM_0000484,ISIC_0024309,nv,follow_up,40.0,male,trunk,dataset/HAM10000_images/ISIC_0024309.jpg,5
+HAM_0001981,ISIC_0024342,nv,follow_up,40.0,male,lower extremity,dataset/HAM10000_images/ISIC_0024342.jpg,5
+HAM_0005939,ISIC_0024327,nv,follow_up,50.0,female,foot,dataset/HAM10000_images/ISIC_0024327.jpg,5
+HAM_0004431,ISIC_0024335,nv,follow_up,45.0,female,lower extremity,dataset/HAM10000_images/ISIC_0024335.jpg,5
+HAM_0002493,ISIC_0024323,mel,histo,50.0,male,lower extremity,dataset/HAM10000_images/ISIC_0024323.jpg,4
+HAM_0003511,ISIC_0024321,nv,follow_up,35.0,male,lower extremity,dataset/HAM10000_images/ISIC_0024321.jpg,5
+HAM_0001812,ISIC_0024326,nv,follow_up,75.0,male,back,dataset/HAM10000_images/ISIC_0024326.jpg,5
+HAM_0001538,ISIC_0024322,nv,follow_up,65.0,female,foot,dataset/HAM10000_images/ISIC_0024322.jpg,5
+HAM_0001359,ISIC_0024312,bkl,histo,75.0,male,lower extremity,dataset/HAM10000_images/ISIC_0024312.jpg,2
+HAM_0006188,ISIC_0024330,df,consensus,40.0,male,lower extremity,dataset/HAM10000_images/ISIC_0024330.jpg,3
+HAM_0004662,ISIC_0024331,bcc,histo,65.0,male,lower extremity,dataset/HAM10000_images/ISIC_0024331.jpg,1
+HAM_0006264,ISIC_0024350,nv,follow_up,35.0,male,lower extremity,dataset/HAM10000_images/ISIC_0024350.jpg,5
+HAM_0002426,ISIC_0024348,nv,follow_up,40.0,female,lower extremity,dataset/HAM10000_images/ISIC_0024348.jpg,5

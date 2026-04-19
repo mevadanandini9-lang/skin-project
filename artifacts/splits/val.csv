@@ -1,0 +1,11 @@
+lesion_id,image_id,dx,dx_type,age,sex,localization,image_path,label
+HAM_0003577,ISIC_0024307,nv,follow_up,50.0,male,lower extremity,dataset/HAM10000_images/ISIC_0024307.jpg,5
+HAM_0002954,ISIC_0024329,akiec,histo,75.0,female,lower extremity,dataset/HAM10000_images/ISIC_0024329.jpg,0
+HAM_0005781,ISIC_0024339,nv,follow_up,50.0,male,trunk,dataset/HAM10000_images/ISIC_0024339.jpg,5
+HAM_0001472,ISIC_0024334,nv,follow_up,45.0,female,trunk,dataset/HAM10000_images/ISIC_0024334.jpg,5
+HAM_0000025,ISIC_0024349,nv,histo,35.0,male,lower extremity,dataset/HAM10000_images/ISIC_0024349.jpg,5
+HAM_0001349,ISIC_0024351,mel,histo,70.0,female,lower extremity,dataset/HAM10000_images/ISIC_0024351.jpg,4
+HAM_0003411,ISIC_0024346,nv,follow_up,50.0,female,trunk,dataset/HAM10000_images/ISIC_0024346.jpg,5
+HAM_0002240,ISIC_0024332,bcc,histo,60.0,male,unknown,dataset/HAM10000_images/ISIC_0024332.jpg,1
+HAM_0007538,ISIC_0024315,mel,histo,55.0,male,trunk,dataset/HAM10000_images/ISIC_0024315.jpg,4
+HAM_0002044,ISIC_0024325,nv,follow_up,40.0,female,trunk,dataset/HAM10000_images/ISIC_0024325.jpg,5
